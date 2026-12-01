@@ -1,0 +1,4 @@
+Package: mx.itson.credencial
+APK: 8721039 bytes
+ADB install: verified
+Emulator: emulator-5554

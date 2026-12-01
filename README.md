@@ -353,6 +353,11 @@ La primera vez tarda (baja Gradle). El APK queda en
 
 ---
 
+## Práctica 26: credencial Ionic/Capacitor
+
+La app híbrida Angular + Ionic + Capacitor vive en [`credencial/`](credencial/README.md). Su README
+documenta Preferences, cámara, sincronización con Android y las respuestas de la práctica.
+
 ## Respuestas de la práctica
 
 1. **¿En qué se diferencia una app de React Native de una página web dentro de una app?** React

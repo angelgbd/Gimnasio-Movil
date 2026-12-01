@@ -1,0 +1,66 @@
+@import '@ionic/angular/css/core.css';
+@import '@ionic/angular/css/normalize.css';
+@import '@ionic/angular/css/structure.css';
+@import '@ionic/angular/css/typography.css';
+@import '@ionic/angular/css/padding.css';
+
+:root {
+  --ion-color-primary: #1fa8e0;
+  --ion-color-primary-rgb: 31, 168, 224;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-shade: #1b94c5;
+  --ion-color-primary-tint: #35b1e3;
+  --ion-toolbar-background: #0f2233;
+  --ion-toolbar-color: #ffffff;
+}
+
+body {
+  background: #f3f7fa;
+}
+
+ion-content {
+  --background: #f3f7fa;
+}
+
+.aviso {
+  display: block;
+  margin: 4px 4px 12px;
+}
+
+.foto-editor,
+.credencial {
+  text-align: center;
+}
+
+.foto-editor {
+  margin: 8px 0 16px;
+}
+
+.foto-editor ion-button {
+  margin-top: 10px;
+}
+
+.foto-formulario,
+.foto-credencial {
+  width: 140px;
+  height: 140px;
+  margin: 0 auto;
+  background: #dceaf1;
+}
+
+.foto-formulario img,
+.foto-credencial img {
+  object-fit: cover;
+}
+
+.credencial h1 {
+  margin: 8px 0;
+  color: #0f2233;
+}
+
+.membresia {
+  margin: 0;
+  color: #537089;
+  font-weight: 700;
+  text-transform: uppercase;
+}
